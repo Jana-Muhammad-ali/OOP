@@ -5,10 +5,6 @@ import java.util.*;
 import javax.swing.JOptionPane;
 
 public class DB {
-
-    // ================== SQL SERVER CONNECTION SETTINGS ==================
-    // Update SERVER_NAME, DB_NAME, DB_USER and DB_PASSWORD to match your SQL Server instance.
-    // Example for a local named instance:  jdbc:sqlserver://localhost\\SQLEXPRESS;...
     private static final String SERVER_NAME = "localhost";
     private static final String PORT        = "1433";
     private static final String DB_NAME     = "FINAL";
@@ -127,9 +123,6 @@ public class DB {
         return null;
     }
 
-    // ================== REGISTER NEW USER ==================
-    // Returns true if the user was created successfully.
-    // Returns false if the email already exists or an error occurred.
     public static boolean registerUser(String name, String email, String password, String role) {
         if (emailExists(email)) {
             System.out.println("Register failed: email already exists.");
